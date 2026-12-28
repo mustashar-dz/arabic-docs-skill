@@ -1,0 +1,9 @@
+{
+  "name": "arabic-docs",
+  "version": "1.0.0",
+  "description": "Correct Arabic in Word, PowerPoint and PDF files: direction, alignment, fonts, numbers and brackets",
+  "author": { "name": "Mustashar", "url": "https://mustashar.org" },
+  "homepage": "https://github.com/mustashar-dz/arabic-docs-skill",
+  "license": "MIT",
+  "keywords": ["arabic", "rtl", "docx", "pptx", "pdf"]
+}

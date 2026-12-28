@@ -1,0 +1,15 @@
+{
+  "name": "mustashar-arabic",
+  "owner": {
+    "name": "Mustashar",
+    "url": "https://mustashar.org"
+  },
+  "plugins": [
+    {
+      "name": "arabic-docs",
+      "source": "./",
+      "description": "Correct Arabic in Word, PowerPoint and PDF files"
+    }
+  ],
+  "description": "Tools from Mustashar for correct Arabic documents"
+}
